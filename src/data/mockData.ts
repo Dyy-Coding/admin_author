@@ -134,9 +134,12 @@ export const mockActivities: Activity[] = [
 ];
 
 export const mockCategories: Category[] = [
-  { id: '1', name: 'Technology', icon: 'Cpu', count: 128 },
-  { id: '2', name: 'Science Fiction', icon: 'Rocket', count: 94 },
-  { id: '3', name: 'Self-Help', icon: 'Heart', count: 156 },
-  { id: '4', name: 'Business', icon: 'Briefcase', count: 89 },
-  { id: '5', name: 'Art & Design', icon: 'Palette', count: 72 },
+  { id: '1', name: 'Technology', icon: '💻', count: 128 },
+  { id: '2', name: 'Science Fiction', icon: '🚀', count: 94 },
+  { id: '3', name: 'Self-Help', icon: '💡', count: 156 },
+  { id: '4', name: 'Business', icon: '📊', count: 89 },
+  { id: '5', name: 'Art & Design', icon: '🎨', count: 72 },
+  { id: '6', name: 'Literature', icon: '📖', count: 201 },
+  { id: '7', name: 'Science', icon: '🔬', count: 113 },
+  { id: '8', name: 'History', icon: '🌍', count: 78 },
 ];

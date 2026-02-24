@@ -1,4 +1,12 @@
-export type Role = 'author' | 'admin';
+export type Role = 'author' | 'admin' | 'reader' | 'guest';
+
+export interface AuthUser {
+  id: string;
+  name: string;
+  email: string;
+  role: Role;
+  avatar: string;
+}
 
 export interface Book {
   id: string;
